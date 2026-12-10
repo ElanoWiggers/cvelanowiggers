@@ -114,12 +114,57 @@
 
 
 						<!-- Contact -->
-							<article id="contact">
-								<h2 class="major">Contact</h2> Telefoon: +31 6 11146524 <p> E-mail: elanowiggers@live.com
-
-								<h3>Adres</h2> Bovenweg 245F <p> 1834CM Sint Pancras Nederland
 							
-							</article>
+<article id="contact">
+    <h2 class="major">Contact</h2>
+
+    <p>Neem gerust contact met mij op via het
+    onderstaande contactformulier.</p>
+
+    <form method="POST"
+          action="https://formspree.io/f/mbgydqge">
+
+        <div class="fields">
+
+            <div class="field half">
+                <label for="name">Naam</label>
+                <input type="text" name="name"
+                       id="name" required />
+            </div>
+
+            <div class="field half">
+                <label for="email">E-mailadres</label>
+                <input type="email" name="email"
+                       id="email" required />
+            </div>
+
+            <div class="field">
+                <label for="subject">Onderwerp</label>
+                <input type="text" name="subject"
+                       id="subject" required />
+            </div>
+
+            <div class="field">
+                <label for="message">Bericht</label>
+                <textarea name="message" id="message"
+                          rows="6" required></textarea>
+            </div>
+
+        </div>
+
+        <ul class="actions">
+            <li>
+                <input type="submit"
+                       value="Verstuur bericht"
+                       class="primary" />
+            </li>
+            <li>
+                <input type="reset" value="Reset" />
+            </li>
+        </ul>
+
+    </form>
+</article>
 
 						<!-- Elements -->
 							<article id="elements">
